@@ -1,0 +1,13 @@
+This folder contains a converted (ONNX, INT8 dynamically quantized) copy of
+  atonlee/koelectra-ko-pii-ner  (https://huggingface.co/atonlee/koelectra-ko-pii-ner, revision 1e75c01e707232401883cf364151bbe2e560c708)
+  Licensed under the Apache License, Version 2.0.
+which is fine-tuned from
+  monologg/koelectra-small-v3-discriminator  (https://huggingface.co/monologg/koelectra-small-v3-discriminator)
+  KoELECTRA, Copyright (c) Jangwon Park, licensed under the Apache License, Version 2.0.
+
+Modifications: exported to ONNX (opset 17) with inputs input_ids/attention_mask and output logits, then
+INT8 dynamic quantization with onnxruntime.quantization.quantize_dynamic. The tokenizer files are unchanged.
+
+You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed
+on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.

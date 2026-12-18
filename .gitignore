@@ -1,0 +1,15 @@
+*.exe
+*.tmp
+*.env
+.env*
+*.log
+study/
+.local/
+.vscode/
+private/
+testdata/
+*.pfx
+*.key
+*.pem
+*.p12
+*.sqlite*

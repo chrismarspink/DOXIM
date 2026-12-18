@@ -1,0 +1,7 @@
+* -text
+*.go diff
+*.md diff
+*.json diff
+*.onnx binary
+*.dll binary
+*.bin binary

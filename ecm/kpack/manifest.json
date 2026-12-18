@@ -1,0 +1,22 @@
+{
+  "knowledge.json": {
+    "Version": "3.9-lab.5",
+    "SHA256": "0a27133709e02fb16aaf31b9b80287afa0097babc2c99e51e7e30a43c2878887"
+  },
+  "impact.json": {
+    "Version": "pin-1",
+    "SHA256": "f8fc4cd7a9b556b54b71148fc7e3cad3f454032b6eef1ffcc28a457e530b0513"
+  },
+  "meaning.json": {
+    "Version": "3.6.0",
+    "SHA256": "d9cf7f39ef57fc34be8aef66989817a98b0b67decd9d3a17b30bac47b5940200"
+  },
+  "shared37.json": {
+    "Version": "3.7.0",
+    "SHA256": "295f736b82a0353dccb82db7eb1264b28bc4ef602f270b0d112279bee1c5bf58"
+  },
+  "graph.json.gz": {
+    "Version": "FOIA9-24c2501d22dc",
+    "SHA256": "cf16fe62e642de616fab75a8c203883620e8712dffa284954dcf182170d62cc3"
+  }
+}

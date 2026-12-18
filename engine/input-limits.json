@@ -1,0 +1,16 @@
+{
+  "file_mib": 20,
+  "text_mib": 5,
+  "pdf_pages": 100,
+  "ocr_images": 32,
+  "min_short_px": 320,
+  "formats": [
+    "text",
+    "docx",
+    "pptx",
+    "hwpx",
+    "xlsx",
+    "pdf",
+    "image"
+  ]
+}

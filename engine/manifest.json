@@ -1,0 +1,59 @@
+{
+ "model": "atonlee/koelectra-ko-pii-ner",
+ "revision": "1e75c01e707232401883cf364151bbe2e560c708",
+ "base_model": "monologg/koelectra-small-v3-discriminator",
+ "license": "Apache-2.0",
+ "inputs": [
+  "input_ids",
+  "attention_mask"
+ ],
+ "output": "logits",
+ "num_labels": 59,
+ "max_tokens": 512,
+ "opset": 17,
+ "quantization": "dynamic QInt8 (onnxruntime.quantization.quantize_dynamic)",
+ "exported_with": {
+  "torch": "2.12.1+cpu",
+  "transformers": "5.12.1",
+  "onnxruntime": "1.31.0"
+ },
+ "exported_at": "2026-10-18T17:45:12+0900",
+ "verification": {
+  "sentences": 300,
+  "fp32_vs_torch_max_abs_logit_diff": 6.6e-05,
+  "fp32_vs_torch_token_argmax_agreement": 1.0,
+  "int8_vs_fp32_entities_fp32": 975,
+  "int8_vs_fp32_entities_int8": 987,
+  "int8_vs_fp32_entity_jaccard": 0.8066,
+  "int8_vs_fp32_entity_recall": 0.8985,
+  "int8_vs_fp32_identical_sentences": 0.78,
+  "int8_covers_fp32_entity_chars": 0.9953,
+  "fp32_covers_int8_entity_chars": 0.9936
+ },
+ "files": {
+  "model_int8.onnx": {
+   "sha256": "64a5954a940a5a0a8b448fb386afc0a9d1a7991ac1d5774c2bba2a6497d7177c",
+   "bytes": 14625123
+  },
+  "tokenizer.json": {
+   "sha256": "9bc85a2412ae3694bffac69cb152a9aafd59fd0357e540a343fa9daa62099c38",
+   "bytes": 814948
+  },
+  "tokenizer_config.json": {
+   "sha256": "9cd988573a9588a6085cd353eeefa09b803dba75b03f58d0c1d302aad3078193",
+   "bytes": 352
+  },
+  "vocab.txt": {
+   "sha256": "6e886927dfcecd22029b1ba80c10a1374740259c1067fc3a28d964b7ae2d55a7",
+   "bytes": 263327
+  },
+  "labels.json": {
+   "sha256": "d31371de7d9fc6cdf2bb197aff3f09c1d6dc6f739673ad8c70e6b0b16fcb5fbe",
+   "bytes": 861
+  },
+  "NOTICE": {
+   "sha256": "91ba0bd4a68d02ceb5d9c179b8a04474746c6fc3e2e426167990dab5fe360dbc",
+   "bytes": 994
+  }
+ }
+}
