@@ -5,3 +5,4 @@ tokenizers<1
 # 시험용: 원본 엔진을 불러와 대조할 때 필요
 networkx
 pytest
+openpyxl  # 기관 세부기준 표(xlsx)를 추출할 때만 필요
