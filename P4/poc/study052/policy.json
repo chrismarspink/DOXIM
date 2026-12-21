@@ -1,0 +1,37 @@
+{
+  "version": "0.5.2",
+  "customer_candidates": 3,
+  "apply_min": 0.8,
+  "open_min": 0.9,
+  "scope_min_terms": 2,
+  "exception_states": [
+    "실값없음",
+    "종료"
+  ],
+  "protect_states": [
+    "현행제한",
+    "진행전",
+    "위험명시"
+  ],
+  "options": {
+    "permit_lowering": true,
+    "permit_proven_exclusion": true
+  },
+  "priority": [
+    "C",
+    "S",
+    "O"
+  ],
+  "resolution": [
+    "failed_check",
+    "strongest_direct_or_bound",
+    "verified_exception",
+    "initial"
+  ],
+  "grade_fields": [
+    "C",
+    "S",
+    "O",
+    "REVIEW"
+  ]
+}

@@ -1,0 +1,16 @@
+**/target/
+**/local-out/
+**/generated/
+**/assets/
+**/__pycache__/
+*.pyc
+*.npz
+*.npy
+*.onnx
+*.bin
+*.xlsx
+*.docx
+*.pptx
+*.db
+*.sqlite*
+*.zip

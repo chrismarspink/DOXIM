@@ -1,0 +1,137 @@
+{
+ "tests": [
+  {
+   "advisory_only": true,
+   "authority": "AGENCY",
+   "confirmed_grade": null,
+   "content": "S",
+   "proposal": "S",
+   "record": "fixture",
+   "reference": "O",
+   "status": "CHECK_UP",
+   "storage": "REVIEW",
+   "transfer": "DENY_PENDING_AUTHORITY"
+  },
+  {
+   "advisory_only": true,
+   "authority": "AGENCY",
+   "confirmed_grade": null,
+   "content": "C",
+   "proposal": "C",
+   "record": "fixture",
+   "reference": "S",
+   "status": "CHECK_UP",
+   "storage": "REVIEW",
+   "transfer": "DENY_PENDING_AUTHORITY"
+  },
+  {
+   "advisory_only": true,
+   "authority": "AGENCY",
+   "confirmed_grade": null,
+   "content": "S",
+   "proposal": "S",
+   "record": "fixture",
+   "reference": "S",
+   "status": "KEEP",
+   "storage": "CHECK_ZONE",
+   "transfer": "DENY_PENDING_AUTHORITY"
+  },
+  {
+   "advisory_only": true,
+   "authority": "AGENCY",
+   "confirmed_grade": null,
+   "content": "O",
+   "proposal": null,
+   "record": "fixture",
+   "reference": "S",
+   "status": "DOWN_NOT_SUPPORTED",
+   "storage": "REVIEW",
+   "transfer": "DENY_PENDING_AUTHORITY"
+  },
+  {
+   "advisory_only": true,
+   "authority": "AGENCY",
+   "confirmed_grade": null,
+   "content": "O",
+   "proposal": "O",
+   "record": "fixture",
+   "reference": "S",
+   "status": "CHECK_DOWN",
+   "storage": "REVIEW",
+   "transfer": "DENY_PENDING_AUTHORITY"
+  },
+  {
+   "advisory_only": true,
+   "authority": "AGENCY",
+   "confirmed_grade": null,
+   "content": "O",
+   "proposal": null,
+   "record": "fixture",
+   "reference": "S",
+   "status": "CHECK_COMBINATION",
+   "storage": "REVIEW",
+   "transfer": "DENY_PENDING_AUTHORITY"
+  },
+  {
+   "advisory_only": true,
+   "authority": "AGENCY",
+   "confirmed_grade": null,
+   "content": "C",
+   "proposal": null,
+   "record": "fixture",
+   "reference": "S",
+   "status": "CONFLICT",
+   "storage": "REVIEW",
+   "transfer": "DENY_PENDING_AUTHORITY"
+  },
+  {
+   "advisory_only": true,
+   "authority": "AGENCY",
+   "confirmed_grade": null,
+   "content": "O",
+   "proposal": null,
+   "record": "fixture",
+   "reference": "S",
+   "status": "NO_CONFIRMED_REFERENCE",
+   "storage": "REVIEW",
+   "transfer": "DENY_PENDING_AUTHORITY"
+  },
+  {
+   "advisory_only": true,
+   "authority": "AGENCY",
+   "confirmed_grade": null,
+   "content": "O",
+   "proposal": null,
+   "record": null,
+   "reference": null,
+   "status": "INCOMPLETE",
+   "storage": "REVIEW",
+   "transfer": "DENY_PENDING_AUTHORITY"
+  },
+  {
+   "confirmed_grade": null,
+   "status": "REJECTED",
+   "storage": "REVIEW",
+   "transfer": "DENY_PENDING_AUTHORITY"
+  },
+  {
+   "confirmed_grade": null,
+   "status": "REJECTED",
+   "storage": "REVIEW",
+   "transfer": "DENY_PENDING_AUTHORITY"
+  },
+  {
+   "advisory_only": true,
+   "authority": "AGENCY",
+   "confirmed_grade": null,
+   "content": "S",
+   "proposal": null,
+   "record": "fixture",
+   "reference": "S",
+   "status": "CONTRADICTORY_PROTECTION",
+   "storage": "REVIEW",
+   "transfer": "DENY_PENDING_AUTHORITY"
+  }
+ ],
+ "synthetic_demo_count": 8
+}

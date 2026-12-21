@@ -1,0 +1,38 @@
+{
+ "base": {
+  "S": 976,
+  "C": 692,
+  "O": 598
+ },
+ "encoder_sha": "99528ff0778900013d53aa156615aa8f14b746273e52f569e9db88fce48491c7",
+ "train_original_sha": "375fe376283fb0f43f4d6e081163dc99d012c3ecb24d0172d19730d2c7e2e345",
+ "train_count": 2266,
+ "unique_pair_texts": 240,
+ "pair_train": {
+  "pairs": 90,
+  "order_ok": 90,
+  "strong_O": 90,
+  "false_O": 2
+ },
+ "calibration": {
+  "pairs": 30,
+  "order_ok": 30,
+  "strong_O": 30,
+  "false_O": 0
+ },
+ "calib_groups": 15,
+ "total_groups": 60,
+ "strict_threshold": 0.0,
+ "fit_seed": "group61",
+ "model_hash": "144a4cb4e8ee491bb888239e86c2c7066dd901528a47570d319d15e53e5d6b56",
+ "model_bytes": 9357,
+ "overlap": 0,
+ "fit_source_sha": [
+  "df27d88323f5a3665f82da7d37345e358d3b2d58bccbcda8ef197e734d7a23d1",
+  "e435dcc50db811d93368244f92e90ee2fd62bf5e330459982eb6e01def1558c7",
+  "45050d3ee3344fc1a3ecb4849bd4ca18ea631516056f0d431b1a64c7eec8f793",
+  "b40c8a341458fab7c2969e9f8ffa55332d6fd0fe66de4f4df2003a14745c9bd3",
+  "669fc8d55b3e1b3382fe613faa7efc5c0eadea67f4da02cb7439f6c57004ed1d",
+  "55ab98fa5ddae2450e0a444a5d55752bd5bb53592b3c50ee843f0b5f7a2b93f8"
+ ]
+}

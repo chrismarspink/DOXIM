@@ -1,0 +1,57 @@
+{
+ "files": {
+  "PLAN.md": "dc46738c771125db0c9f640d1067dc459b1f2b4aa50c374ecf7321db700170e0",
+  "inputs.json": "f1c10d6e3886573afe8d3459d47b4f6e8d2ab3da60fb2837a109ced895896f85",
+  "graph.json": "51fdfa740d62e61996cfc6cef7ef1ea961267af4e02f79292936579846263514",
+  "catalog.py": "c6ea1a26fe058dfed9a9b4fc5a92c072f221cbe7addeda0f4a27355ca39c4e02",
+  "prepare.py": "db464ca67d715cd1683608d2b210d68b5610a868539d1dc11fd0fcbc700dd6c4",
+  "engine.py": "40ac52bc46405a84f4746b8903263cd315cc23cfc805700fb19a2258c486ac17",
+  "predict.py": "dc17caac9d584743c3b5c17d670cb2affa42431343ddf5c820713dba37e77afc",
+  "src/main.rs": "5e0de68d9873799196d23e4dd52988d43917dc9bc6462038c31d621b8cd3a238",
+  "weights": "a6b8b74f3ce5d6001b9e15283f9e3cdb578cbe935daccbae1842ad159207c7c2",
+  "binary": "9e7cbc28e695d66e1f8b6c1b273af843808bf1502864fe174f92e81341b9468e",
+  "graph": "dbe495e42e8df42b09f8c0a49e4f40735e962ca63773c2c6b1da5ddda67d60ca"
+ },
+ "batches": {
+  "post300": {
+   "n": 300,
+   "sha": "342a4cb9598f58794c356e4cd8b60dc30499ce038579942a194f83ff8b597c22",
+   "s_cpu_wall": {
+    "embedding": 23.520945199998096,
+    "frozen": 0.3665504000382498,
+    "research_all_arms": 0.16438719991128892,
+    "total": 24.10608019994106
+   }
+  },
+  "val300": {
+   "n": 300,
+   "sha": "7954db921705d2adcfe35eba24eae600562b2258bc606726a988bc60f69eed41",
+   "s_cpu_wall": {
+    "embedding": 25.31287359993439,
+    "frozen": 0.38778150000143796,
+    "research_all_arms": 0.16174300003331155,
+    "total": 25.913529800018296
+   }
+  },
+  "new_b": {
+   "n": 36,
+   "sha": "a1ef5b835d37366192d6ceea2a149b5812ce110bf8225e45c2c1040796034d37",
+   "s_cpu_wall": {
+    "embedding": 0.9268124999944121,
+    "frozen": 0.21397490007802844,
+    "research_all_arms": 0.00853379990439862,
+    "total": 1.205034299986437
+   }
+  },
+  "new_c": {
+   "n": 36,
+   "sha": "2f6621cbd6ddd885565011fd89968074dd155596c9f28766428cfba8e491eae7",
+   "s_cpu_wall": {
+    "embedding": 1.172516499995254,
+    "frozen": 0.2156920999987051,
+    "research_all_arms": 0.010958399972878397,
+    "total": 1.4589332999894395
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "agency": "우정사업본부",
+  "ttl_seconds": 86400,
+  "distinct_to_C": null,
+  "revision": "P4.062-postal-trial-1",
+  "common_ruleset": "DOXIM-044-local-v1",
+  "test_only": true
+}

@@ -1,0 +1,39 @@
+{
+ "organization": "우정사업본부",
+ "approved": 0,
+ "source_version": "84bceda9653683a00602ac1085a5d1916b74a2950306880afefa57798b300257",
+ "nodes": {
+  "agency": 1,
+  "common": 8,
+  "business": 2,
+  "department": 25,
+  "task": 200,
+  "criterion": 235,
+  "concept": 20,
+  "pattern": 60,
+  "function": 33,
+  "brm_entry": 18,
+  "local_job": 17,
+  "trial_condition": 33
+ },
+ "edges": {
+  "allows": 8,
+  "owns": 25,
+  "contains": 33,
+  "listed": 35,
+  "scope": 1,
+  "responsible": 235,
+  "describes": 235,
+  "references": 303,
+  "special": 2,
+  "suggests": 31,
+  "topic": 20,
+  "detail": 20,
+  "exception": 20,
+  "topic_candidate": 45,
+  "alias_candidate": 2,
+  "consider": 33,
+  "name_candidate": 23
+ },
+ "sha256": "dbe495e42e8df42b09f8c0a49e4f40735e962ca63773c2c6b1da5ddda67d60ca"
+}

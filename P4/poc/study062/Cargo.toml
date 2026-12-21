@@ -1,0 +1,25 @@
+[package]
+name = "postal-retrieval"
+version = "0.6.2"
+edition="2021"
+publish=false
+
+[dependencies]
+doxim-p4-044={path="../judge044"}
+ort={version="=2.0.0-rc.15",default-features=false,features=["std","load-dynamic","api-23"]}
+tokenizers={version="=0.22.2",default-features=false,features=["fancy-regex"]}
+serde_json="1"
+serde={version="1",features=["derive"]}
+anyhow="1"
+unicode-normalization="0.1"
+unicode-general-category="1.1"
+regex="1"
+aho-corasick="1"
+sha2="0.10"
+
+[profile.release]
+strip="symbols"
+opt-level=3
+[[bin]]
+name="post-evidence"
+path="src/evidence.rs"

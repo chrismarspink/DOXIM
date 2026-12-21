@@ -1,0 +1,28 @@
+[package]
+name = "doxim-p4-044"
+version = "0.4.4"
+edition = "2021"
+
+[dependencies]
+ort = {version="=2.0.0-rc.15",default-features=false,features=["std","load-dynamic","api-23"]}
+serde_json = "1"
+serde = {version="1",features=["derive"]}
+unicode-normalization="0.1"
+unicode-general-category="1.1"
+regex="1"
+sha2="0.10"
+aho-corasick="1"
+anyhow="1"
+
+[profile.release]
+strip="symbols"
+opt-level=3
+
+[features]
+lab-no-ai=[]
+lab-parser-only=[]
+
+lab-rows-only=[]
+
+
+
