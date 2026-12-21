@@ -1,0 +1,7 @@
+numpy
+scikit-learn
+onnxruntime
+tokenizers<1
+# 시험용: 원본 엔진을 불러와 대조할 때 필요
+networkx
+pytest
